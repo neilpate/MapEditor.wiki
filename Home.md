@@ -1,3 +1,3 @@
 First maps now constructable.
 
-![](Screenshots/First%20Map.PNG)
+![Screenshot](Screenshots/First%20Map.PNG)
