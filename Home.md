@@ -1,3 +1,3 @@
 First maps now constructable.
 
-![Screenshot](../master/Screenshots/FirstMap.PNG)
+![Screenshot](https://github.com/neilpate/MapEditor/blob/master/Screenshots/FirstMap.PNG)
