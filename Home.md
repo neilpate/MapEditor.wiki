@@ -1,3 +1,3 @@
 First maps now constructable.
 
-![Screenshot](FirstMapInRoot.PNG)
+![Screenshot](../FirstMapInRoot.PNG)
